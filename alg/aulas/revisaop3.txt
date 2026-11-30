@@ -1,0 +1,2 @@
+oxigenio 8
+carbono 4
