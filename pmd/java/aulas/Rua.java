@@ -5,7 +5,6 @@ import java.util.Scanner;
 
 public class Rua {
 
-
   private final int Q = 10;
   private Casa[] casas = new Casa[Q];
 

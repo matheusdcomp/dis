@@ -15,7 +15,7 @@ public class Pacote<T extends Serializable & Comparable<T>> implements Comparabl
   }
 
   public Pacote(T conteudo) {
-    this.conteudo = conteudo;
+  this.conteudo = conteudo;
     this.erro = null;
     this.status = true;
   }
