@@ -37,14 +37,21 @@ public class Pessoa implements Comparable<Pessoa> {
   }
 
   public int compareTo(Pessoa p) {
-    return this.idade - p.idade;
+    int r = this.idade - p.idade;
+    if (r == 0)
+      r = this.nome.compareTo(p.nome);
+    if (r == 0)
+      r = Float.compare(this.altura, p.altura);
+    return r;
   }
+
+
 
   public boolean equals(Object obj) {
     return obj != null && (
       this == obj || (
         obj instanceof Pessoa && //obj.getClass() == Pessoa.class se não desejar comparação com classes filhas
-        this.nome == ((Pessoa)obj).nome &&
+        this.nome.equals(((Pessoa)obj).nome) &&
         this.idade == ((Pessoa)obj).idade &&
         this.altura == ((Pessoa)obj).altura 
       )
@@ -76,3 +83,4 @@ public class Pessoa implements Comparable<Pessoa> {
   }
 
 }
+
